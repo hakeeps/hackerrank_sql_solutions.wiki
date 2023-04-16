@@ -2,8 +2,14 @@
 
 Query all columns (attributes) for every row in the CITY table.
 
-
 # Solution: 
+
+`SELECT 
+* 
+FROM 
+city;`
+
+# Explanation: 
 
 Let's start by first writing down a basic select query format including the SELECT, FROM, and WHERE clauses. 
 
@@ -32,14 +38,6 @@ FROM
 city`
 
 Finally, we can add a semi-colon and submit! 
-
-`SELECT 
-* 
-FROM 
-city;`
-
-
-# Answer: 
 
 `SELECT 
 * 
