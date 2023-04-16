@@ -4,6 +4,16 @@ Query all columns for all American cities in the CITY table with populations lar
 
 # Solution: 
 
+`SELECT 
+* 
+FROM 
+city 
+WHERE 
+countrycode = 'USA' 
+AND population > 100000;`
+
+# Explanation: 
+
 Let's first take a closer look at the CITY table itself. We can do this either by querying the whole table or by looking over the handy dandy table hackerrank provides. 
 We'll find that it includes fields for ID, name, countrycode, district, and population. What we want our query to do is to output all columns for records that match two 
 specifications. This includes when population is greater than 100000 and when the city's country is America. 
@@ -45,21 +55,10 @@ To find population of over 100000 we can use the operator > between population a
 Additionally, since we want the output to show cities that are in America that have a population of over 100000, we'll need to use an AND clause between the two 
 criteria. This tells sql to only pull all the columns for records that are in America AND have a population > 100000.
 
-`SELECT `
-`* `
-`FROM `
-`city `
-`WHERE `
-`countrycode = 'USA' `
-`AND population > 100000;`
-
-
-# Answer: 
-
-`SELECT `
-`* `
-`FROM `
-`city `
-`WHERE `
-`countrycode = 'USA' `
-`AND population > 100000;`
+`SELECT 
+* 
+FROM 
+city 
+WHERE 
+countrycode = 'USA' 
+AND population > 100000;`
