@@ -50,7 +50,7 @@ Lastly, we need to add in the second criteria of population.
 
 To find population of over 100000 we can use the operator > between population and 100000: 
 
-> population > 100000 
+population > 100000 
 
 Additionally, since we want the output to show cities that are in America that have a population of over 100000, we'll need to use an AND clause between the two 
 criteria. This tells sql to only pull all the columns for records that are in America AND have a population > 100000.
